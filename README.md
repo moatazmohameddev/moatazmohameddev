@@ -63,6 +63,22 @@ A cryptocurrency market analysis product concept, with a planned service archite
 
 ---
 
+## Android Apps
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.cody.cody_platform"><img src="https://img.shields.io/badge/Google%20Play-Cody%20Platform-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Cody Platform on Google Play"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.ekhtar.ekhtar"><img src="https://img.shields.io/badge/Google%20Play-Ekhtar-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Ekhtar on Google Play"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.fawateery.offline"><img src="https://img.shields.io/badge/Google%20Play-Fawateery%20Offline-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Fawateery Offline on Google Play"/></a>
+  <a href="https://play.google.com/store/apps/details?id=com.products.invoice"><img src="https://img.shields.io/badge/Google%20Play-Products%20%26%20Invoice-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Products and Invoice on Google Play"/></a>
+</p>
+
+- [Cody Platform](https://play.google.com/store/apps/details?id=com.cody.cody_platform) — Educational platform.
+- [Ekhtar](https://play.google.com/store/apps/details?id=com.ekhtar.ekhtar) — Online shopping marketplace.
+- [Fawateery Offline](https://play.google.com/store/apps/details?id=com.fawateery.offline) — Offline invoicing and product management.
+- [Products & Invoice](https://play.google.com/store/apps/details?id=com.products.invoice) — Products and invoicing application.
+
+---
+
 ## Technology
 
 <p align="center">
