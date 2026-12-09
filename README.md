@@ -1,4 +1,4 @@
-![Moataz Mohamed — Software Engineer](./assets/profile-banner.svg)
+![Moataz Mohamed — Software Engineer](./assets/profile-banner-v2.svg)
 
 <h1 align="center">Moataz Mohamed</h1>
 <h3 align="center">Software Engineer · Flutter & Full-Stack Development</h3>
