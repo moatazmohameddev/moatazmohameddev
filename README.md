@@ -23,58 +23,21 @@
 
 ## Selected Projects
 
-### Cody Platform
-A mobile application published on Google Play.
-
-**Flutter · Dart**
-
+### 1. Cody Platform
+<p>Android application published under package ID <code>com.cody.cody_platform</code>.</p>
 <p><a href="https://play.google.com/store/apps/details?id=com.cody.cody_platform"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Cody Platform"/></a></p>
 
-<p align="center">
-  <img src="./assets/fawateery-card.svg" alt="Fawateery Offline — offline invoicing for Windows and Android" width="100%"/>
-</p>
-
-### Fawateery Offline
-An offline-first invoicing and product management application for Windows and Android. Includes invoice printing and backup/restore workflows.
-
-**Flutter · Dart · SQLite**
-
-<p><a href="https://play.google.com/store/apps/details?id=com.fawateery.offline"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Fawateery Offline"/></a></p>
-
-<p align="center">
-  <img src="./assets/products-invoice-card.svg" alt="Products and Invoice — business invoicing SaaS" width="100%"/>
-</p>
-
-### Products & Invoice
-A business-focused application for managing products and invoices.
-
-**Flutter · Dart · Firebase**
-
-<p><a href="https://play.google.com/store/apps/details?id=com.products.invoice"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Products and Invoice"/></a></p>
-
-### Ekhtar Marketplace
-A multi-vendor marketplace connecting customers and merchants, supported by a dedicated administration experience.
-
-**Flutter · Firebase**
-
+### 2. Ekhtar
+<p>Android application published under package ID <code>com.ekhtar.ekhtar</code>.</p>
 <p><a href="https://play.google.com/store/apps/details?id=com.ekhtar.ekhtar"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Ekhtar"/></a></p>
 
-### Restaurant Management System
-A restaurant platform with separate administration tools and a customer-facing digital menu.
+### 3. Fawateery Offline
+<p>Offline invoicing application published under package ID <code>com.fawateery.offline</code>.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.fawateery.offline"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Fawateery Offline"/></a></p>
 
-**Flutter · Firebase · Cloudinary**
-
-### Cartoon World
-A cross-platform cartoon discovery and video-player application.
-
-**Flutter**
-
-### Crypto Intelligence
-A cryptocurrency market analysis product concept, with a planned service architecture for market data and analytics.
-
-**NestJS · PostgreSQL · Redis · Docker**
-
----
+### 4. Products & Invoice
+<p>Application published under package ID <code>com.products.invoice</code>.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.products.invoice"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Products & Invoice"/></a></p>
 
 ---
 
