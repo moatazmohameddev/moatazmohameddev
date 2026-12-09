@@ -23,6 +23,13 @@
 
 ## Selected Projects
 
+### Cody Platform
+A mobile application published on Google Play.
+
+**Flutter · Dart**
+
+<p><a href="https://play.google.com/store/apps/details?id=com.cody.cody_platform"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Cody Platform"/></a></p>
+
 <p align="center">
   <img src="./assets/fawateery-card.svg" alt="Fawateery Offline — offline invoicing for Windows and Android" width="100%"/>
 </p>
@@ -32,19 +39,25 @@ An offline-first invoicing and product management application for Windows and An
 
 **Flutter · Dart · SQLite**
 
+<p><a href="https://play.google.com/store/apps/details?id=com.fawateery.offline"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Fawateery Offline"/></a></p>
+
 <p align="center">
   <img src="./assets/products-invoice-card.svg" alt="Products and Invoice — business invoicing SaaS" width="100%"/>
 </p>
 
 ### Products & Invoice
-A business-focused SaaS concept for managing products and invoices, designed around practical merchant workflows.
+A business-focused application for managing products and invoices.
 
 **Flutter · Dart · Firebase**
+
+<p><a href="https://play.google.com/store/apps/details?id=com.products.invoice"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Products and Invoice"/></a></p>
 
 ### Ekhtar Marketplace
 A multi-vendor marketplace connecting customers and merchants, supported by a dedicated administration experience.
 
 **Flutter · Firebase**
+
+<p><a href="https://play.google.com/store/apps/details?id=com.ekhtar.ekhtar"><img src="https://img.shields.io/badge/Google%20Play-Download-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Download Ekhtar"/></a></p>
 
 ### Restaurant Management System
 A restaurant platform with separate administration tools and a customer-facing digital menu.
@@ -62,20 +75,6 @@ A cryptocurrency market analysis product concept, with a planned service archite
 **NestJS · PostgreSQL · Redis · Docker**
 
 ---
-
-## Android Apps
-
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.cody.cody_platform"><img src="https://img.shields.io/badge/Google%20Play-Cody%20Platform-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Cody Platform on Google Play"/></a>
-  <a href="https://play.google.com/store/apps/details?id=com.ekhtar.ekhtar"><img src="https://img.shields.io/badge/Google%20Play-Ekhtar-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Ekhtar on Google Play"/></a>
-  <a href="https://play.google.com/store/apps/details?id=com.fawateery.offline"><img src="https://img.shields.io/badge/Google%20Play-Fawateery%20Offline-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Fawateery Offline on Google Play"/></a>
-  <a href="https://play.google.com/store/apps/details?id=com.products.invoice"><img src="https://img.shields.io/badge/Google%20Play-Products%20%26%20Invoice-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Products and Invoice on Google Play"/></a>
-</p>
-
-- [Cody Platform](https://play.google.com/store/apps/details?id=com.cody.cody_platform) — Educational platform.
-- [Ekhtar](https://play.google.com/store/apps/details?id=com.ekhtar.ekhtar) — Online shopping marketplace.
-- [Fawateery Offline](https://play.google.com/store/apps/details?id=com.fawateery.offline) — Offline invoicing and product management.
-- [Products & Invoice](https://play.google.com/store/apps/details?id=com.products.invoice) — Products and invoicing application.
 
 ---
 
