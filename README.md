@@ -1,87 +1,100 @@
 ![Moataz Mohamed — Software Engineer](./assets/profile-banner.svg)
 
-# Moataz Mohamed
+<h1 align="center">Moataz Mohamed</h1>
+<h3 align="center">Software Engineer · Flutter & Full-Stack Development</h3>
 
-### Software Engineer · Flutter & Full-Stack Development
+<p align="center">
+  <a href="https://moatazmohamed.com"><img src="https://img.shields.io/badge/Portfolio-moatazmohamed.com-0b8db5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/moatazmohameddev"><img src="https://img.shields.io/badge/GitHub-@moatazmohameddev-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
 
-I build practical software products with a focus on clean architecture, reliable workflows, and polished user experiences.
-
-- **Core focus:** Flutter, Dart, Firebase, backend systems, and product engineering.
-- **Portfolio:** [moatazmohamed.com](https://moatazmohamed.com)
-
----
-
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/moatazmohameddev/fawateery_offline">
-<img src="./assets/fawateery-card.svg" alt="Fawateery Offline" width="100%"/>
-</a>
-<h3><a href="https://github.com/moatazmohameddev/fawateery_offline">Fawateery Offline</a></h3>
-<p>Offline invoicing and product management for Windows and Android, with printing and backup/restore workflows.</p>
-<sub>Flutter · SQLite</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/moatazmohameddev/products-invoice">
-<img src="./assets/products-invoice-card.svg" alt="Products and Invoice" width="100%"/>
-</a>
-<h3><a href="https://github.com/moatazmohameddev/products-invoice">Products &amp; Invoice</a></h3>
-<p>A business-focused invoicing and products management SaaS.</p>
-<sub>Flutter · Firebase</sub>
-</td>
-</tr>
-</table>
-
----
-
-## Other Work
-
-- **Ekhtar Marketplace** — Multi-vendor marketplace with customer, merchant, and admin experiences.
-- **Restaurant Management System** — Restaurant admin tools and a customer-facing digital menu.
-- **Cartoon World** — Cross-platform cartoon streaming/player application.
-- **Crypto Intelligence** — Crypto-market analysis product concept.
-
-*Additional project repositories and demos will be linked here as they become publicly available.*
-
----
-
-## Tech Stack
-
-**Mobile & Cross-platform**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-**Backend & Data**
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Tools**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## GitHub Activity
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=moatazmohameddev&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moatazmohameddev&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<p align="center">
+  I design and build useful digital products — from cross-platform apps and offline-first tools to business platforms and backend-powered services.
 </p>
 
 ---
 
-## Connect
+## About Me
 
-- **Portfolio:** [moatazmohamed.com](https://moatazmohamed.com)
-- **GitHub:** [@moatazmohameddev](https://github.com/moatazmohameddev)
+- Building software products with an emphasis on **maintainability, usability, and real-world workflows**.
+- Working across **Flutter applications, backend services, databases, and integrations**.
+- Interested in product architecture, performance, automation, and thoughtful UI/UX.
+- Based in Egypt.
 
-<p align="center"><i>Building useful products, one feature at a time.</i></p>
+## Selected Projects
+
+<p align="center">
+  <img src="./assets/fawateery-card.svg" alt="Fawateery Offline — offline invoicing for Windows and Android" width="100%"/>
+</p>
+
+### Fawateery Offline
+An offline-first invoicing and product management application for Windows and Android. Includes invoice printing and backup/restore workflows.
+
+**Flutter · Dart · SQLite**
+
+<p align="center">
+  <img src="./assets/products-invoice-card.svg" alt="Products and Invoice — business invoicing SaaS" width="100%"/>
+</p>
+
+### Products & Invoice
+A business-focused SaaS concept for managing products and invoices, designed around practical merchant workflows.
+
+**Flutter · Dart · Firebase**
+
+### Ekhtar Marketplace
+A multi-vendor marketplace connecting customers and merchants, supported by a dedicated administration experience.
+
+**Flutter · Firebase**
+
+### Restaurant Management System
+A restaurant platform with separate administration tools and a customer-facing digital menu.
+
+**Flutter · Firebase · Cloudinary**
+
+### Cartoon World
+A cross-platform cartoon discovery and video-player application.
+
+**Flutter**
+
+### Crypto Intelligence
+A cryptocurrency market analysis product concept, with a planned service architecture for market data and analytics.
+
+**NestJS · PostgreSQL · Redis · Docker**
+
+---
+
+## Technology
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,nestjs,postgres,redis,sqlite,docker,git,github,vscode&theme=dark" alt="Technology stack"/>
+</p>
+
+**Mobile & UI:** Flutter, Dart, responsive application design
+
+**Backend & Data:** NestJS, Firebase, PostgreSQL, Redis, SQLite
+
+**Engineering Tools:** Docker, Git, GitHub
+
+---
+
+## GitHub Overview
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=moatazmohameddev&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moatazmohameddev&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=moatazmohameddev&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity"/>
+</p>
+
+---
+
+## Let's Connect
+
+<p align="center">
+  <a href="https://moatazmohamed.com"><img src="https://img.shields.io/badge/Website-Visit%20Portfolio-0b8db5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio"/></a>
+  <a href="https://github.com/moatazmohameddev"><img src="https://img.shields.io/badge/GitHub-Follow%20Me-171515?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+</p>
+
+<p align="center"><i>Turning ideas into useful, reliable software.</i></p>
