@@ -1,10 +1,11 @@
+![Moataz Mohamed — Software Engineer](./assets/profile-banner.svg)
+
 # Moataz Mohamed
 
 ### Software Engineer · Flutter & Full-Stack Development
 
 I build practical software products with a focus on clean architecture, reliable workflows, and polished user experiences.
 
-- **Currently building:** business tools, offline-first applications, and cross-platform products.
 - **Core focus:** Flutter, Dart, Firebase, backend systems, and product engineering.
 - **Portfolio:** [moatazmohamed.com](https://moatazmohamed.com)
 
@@ -12,14 +13,37 @@ I build practical software products with a focus on clean architecture, reliable
 
 ## Featured Projects
 
-| Project | What it does | Technologies |
-|---|---|---|
-| **Fawateery Offline** | Offline invoicing and product management for Windows and Android, with printing and backup/restore workflows. | Flutter · SQLite |
-| **Products & Invoice** | A business-focused invoicing and products management SaaS. | Flutter · Firebase |
-| **Ekhtar Marketplace** | A multi-vendor marketplace with customer, merchant, and admin experiences. | Flutter · Firebase |
-| **Restaurant Management System** | Restaurant admin tools and a customer-facing digital menu. | Flutter · Firebase · Cloudinary |
-| **Cartoon World** | A cross-platform cartoon streaming/player application. | Flutter |
-| **Crypto Intelligence** | A crypto-market analysis product concept with a planned backend architecture. | NestJS · PostgreSQL · Redis · Docker |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/moatazmohameddev/fawateery_offline">
+<img src="./assets/fawateery-card.svg" alt="Fawateery Offline" width="100%"/>
+</a>
+<h3><a href="https://github.com/moatazmohameddev/fawateery_offline">Fawateery Offline</a></h3>
+<p>Offline invoicing and product management for Windows and Android, with printing and backup/restore workflows.</p>
+<sub>Flutter · SQLite</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/moatazmohameddev/products-invoice">
+<img src="./assets/products-invoice-card.svg" alt="Products and Invoice" width="100%"/>
+</a>
+<h3><a href="https://github.com/moatazmohameddev/products-invoice">Products &amp; Invoice</a></h3>
+<p>A business-focused invoicing and products management SaaS.</p>
+<sub>Flutter · Firebase</sub>
+</td>
+</tr>
+</table>
+
+---
+
+## Other Work
+
+- **Ekhtar Marketplace** — Multi-vendor marketplace with customer, merchant, and admin experiences.
+- **Restaurant Management System** — Restaurant admin tools and a customer-facing digital menu.
+- **Cartoon World** — Cross-platform cartoon streaming/player application.
+- **Crypto Intelligence** — Crypto-market analysis product concept.
+
+*Additional project repositories and demos will be linked here as they become publicly available.*
 
 ---
 
@@ -60,8 +84,4 @@ I build practical software products with a focus on clean architecture, reliable
 - **Portfolio:** [moatazmohamed.com](https://moatazmohamed.com)
 - **GitHub:** [@moatazmohameddev](https://github.com/moatazmohameddev)
 
----
-
-<p align="center">
-  <i>Building useful products, one feature at a time.</i>
-</p>
+<p align="center"><i>Building useful products, one feature at a time.</i></p>
