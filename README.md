@@ -26,6 +26,10 @@ I build practical digital products — from education platforms and multi-vendor
 
 ### 01 · Cody Platform — Education Platform
 
+<div align="center">
+  <img src="assets/projects/cody-platform.webp" alt="Cody Platform project preview" width="360">
+</div>
+
 A learning platform that helps teachers publish courses, videos, exams, and assignments. Students can follow their progress and video-completion achievements, while parents can track their children's learning journey.
 
 **Highlights:** Courses · Exams & Assignments · Student Progress · Parent Access
@@ -35,6 +39,10 @@ A learning platform that helps teachers publish courses, videos, exams, and assi
 ---
 
 ### 02 · Ekhtar Marketplace — Multi-Vendor Marketplace
+
+<div align="center">
+  <img src="assets/projects/ekhtar-marketplace.webp" alt="Ekhtar Marketplace project preview" width="360">
+</div>
 
 A multi-vendor marketplace bringing buying, selling, and rentals together. Merchants can create stores and showcase their products, while customers can discover products, compare offers, and find what they need.
 
@@ -46,6 +54,10 @@ A multi-vendor marketplace bringing buying, selling, and rentals together. Merch
 
 ### 03 · Fawateery Offline — Offline Invoicing
 
+<div align="center">
+  <img src="assets/projects/fawateery-offline.webp" alt="Fawateery Offline project preview" width="360">
+</div>
+
 An offline-first invoicing app for managing products, prices, units, and sales invoices without requiring an internet connection. Includes camera barcode scanning, A4 and thermal printing, invoice sharing as images, and backup/restore.
 
 **Highlights:** Offline First · Barcode Scanning · A4 & Thermal Printing · Invoice Sharing
@@ -56,6 +68,10 @@ An offline-first invoicing app for managing products, prices, units, and sales i
 ---
 
 ### 04 · Products & Invoice — Business Management
+
+<div align="center">
+  <img src="assets/projects/products-invoice.webp" alt="Products & Invoice project preview" width="360">
+</div>
 
 A business management application for organizing products, quantities, customers, and suppliers, creating sales and purchase invoices, and tracking expenses and revenue in one place.
 
