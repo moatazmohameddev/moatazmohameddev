@@ -67,7 +67,9 @@ A business management application for organizing products, quantities, customers
 
 ### 05 · MR Remote — Remote Control Utility
 
-A standalone GitHub project. See the published v1.0.0 release for details and downloads.
+A standalone remote-control project with downloadable Android and Windows builds.
+
+**Downloads:** Android APK · Windows Setup
 
 [![Release](https://img.shields.io/badge/Release-v1.0.0-6f42c1?style=flat-square&logo=github)](https://github.com/moatazmohameddev/MR-remote/releases/tag/v1.0.0)
 [View Repository](https://github.com/moatazmohameddev/MR-remote)
