@@ -83,6 +83,10 @@ A business management application for organizing products, quantities, customers
 
 ### 05 · MR Remote — Remote Control Utility
 
+<div align="center">
+  <img src="assets/projects/mr-remote.webp" alt="MR Remote project preview" width="360">
+</div>
+
 A standalone remote-control project with downloadable Android and Windows builds.
 
 **Downloads:** Android APK · Windows Setup
